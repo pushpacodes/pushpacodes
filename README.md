@@ -10,7 +10,7 @@
 ## 👩‍💻 About Me
 
 - 🎓 Final-Year B.E. Artificial Intelligence & Machine Learning student at **CBIT**
-- 💯 Current CGPA: **9.35/10**
+- 💯 Current CGPA: **9.39/10**
 - 💻 Passionate about **Software Development, AI, and Problem Solving**
 - 🌱 Currently learning **MERN Stack** and **Backend Development**
 - 🧩 Solved **100+ DSA Problems** on LeetCode
@@ -75,6 +75,7 @@
 - 🎓 Maintaining **9.35 CGPA** in B.E. AIML
 - 💻 Participant – **Smart India Hackathon**
 - 💻 Participant – **Adobe India Hackathon**
+- earned badge on **leetcode**
 
 ---
 
