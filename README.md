@@ -13,9 +13,9 @@
 - 💯 Current CGPA: **9.39/10**
 - 💻 Passionate about **Software Development, AI, and Problem Solving**
 - 🌱 Currently learning **MERN Stack** and **Backend Development**
-- 🧩 Solved **100+ DSA Problems** on LeetCode
+- 🧩 Solved **200+ DSA Problems** on LeetCode
 - 🚀 Building real-world projects using **Python, Flask, FAISS, and LLMs**
-- 🎯 Looking for **Software Engineering & Full-Stack Development Internship Opportunities**
+- 🎯 Looking for **Software Engineering & Full-Stack Development Full-Time Opportunities**
 
 ---
 
@@ -31,6 +31,7 @@
 ![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### ⚙️ Backend
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
@@ -72,10 +73,10 @@
 ## 🏆 Achievements
 
 - 🎯 Solved **100+ DSA Problems** on LeetCode
-- 🎓 Maintaining **9.35 CGPA** in B.E. AIML
+- 🎓 Maintaining **9.39 CGPA** in B.E. AIML
 - 💻 Participant – **Smart India Hackathon**
 - 💻 Participant – **Adobe India Hackathon**
-- earned badge on **leetcode**
+- earned badges on **leetcode**
 
 ---
 
